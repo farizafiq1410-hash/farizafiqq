@@ -1,0 +1,122 @@
+/* =========================================================
+   SUBTLE EDITORIAL MOTION & REVEALS
+========================================================= */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity var(--duration-slow) var(--ease-editorial),
+    transform var(--duration-slow) var(--ease-editorial);
+  will-change: opacity, transform;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 {
+  transition-delay: 0.08s;
+}
+
+.reveal-delay-2 {
+  transition-delay: 0.16s;
+}
+
+.reveal-delay-3 {
+  transition-delay: 0.24s;
+}
+
+/* Status indicator subtle pulse */
+@keyframes statusPulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(53, 59, 167, 0.45);
+  }
+  55% {
+    box-shadow: 0 0 0 7px rgba(53, 59, 167, 0);
+  }
+}
+
+.status-dot {
+  animation: statusPulse 2.4s ease-out infinite;
+}
+
+/* Smooth Case Study Tab Swap */
+@keyframes caseFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.case-fade-in {
+  animation: caseFadeIn 0.48s var(--ease-editorial) both;
+}
+
+/* Lightbox dialog entrance */
+@keyframes modalPop {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.lightbox.is-open .lightbox-dialog {
+  animation: modalPop 0.34s var(--ease-editorial) both;
+}
+
+/* Slideshow live progress bar */
+@keyframes slideshowProgress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.slideshow-progress-fill.is-animating {
+  animation: slideshowProgress var(--slide-duration, 3200ms) linear forwards;
+}
+
+/* Seamless endless horizontal loop (duplicated track translates exactly -50%) */
+@keyframes endlessLoopScroll {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  .endless-track {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal,
+  .case-fade-in,
+  .lightbox.is-open .lightbox-dialog {
+    opacity: 1 !important;
+    transform: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .status-dot {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,52 @@
+:root {
+  /* Requested Color Palette + Pure Black & White */
+  --color-indigo: #353ba7;
+  --color-ice: #f8f9fe;
+  --color-navy: #2d4286;
+  --color-periwinkle: #698ae8;
+  --color-lavender: #e1e7f6;
+  --color-black: #000000;
+  --color-white: #ffffff;
+
+  /* Semantic Surface Tokens */
+  --bg-page: var(--color-ice);
+  --bg-surface: var(--color-white);
+  --bg-subtle: var(--color-lavender);
+  --bg-dark: var(--color-black);
+
+  /* Semantic Text Tokens */
+  --text-strong: var(--color-black);
+  --text-body: var(--color-navy);
+  --text-muted: var(--color-periwinkle);
+  --text-inverse: var(--color-white);
+  --text-inverse-muted: rgba(248, 249, 254, 0.72);
+
+  /* Accent & Borders */
+  --accent-primary: var(--color-indigo);
+  --accent-hover: var(--color-periwinkle);
+  --border-hairline: var(--color-lavender);
+  --border-strong: rgba(45, 66, 134, 0.2);
+  --border-dark-hairline: rgba(255, 255, 255, 0.14);
+
+  /* Typography — 100% Poppins */
+  --font-sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1220px;
+  --nav-height: 76px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Subtle Editorial Shadows */
+  --shadow-soft: 0 12px 34px -16px rgba(45, 66, 134, 0.14);
+  --shadow-hover: 0 22px 46px -18px rgba(53, 59, 167, 0.22);
+  --shadow-dark: 0 24px 60px -20px rgba(0, 0, 0, 0.55);
+
+  /* Editorial Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 0.24s;
+  --duration-base: 0.45s;
+  --duration-slow: 0.75s;
+}
