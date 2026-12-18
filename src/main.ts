@@ -1239,3 +1239,12 @@ document.addEventListener("DOMContentLoaded", () => {
   const app = new EditorialPortfolioApp();
   app.init();
 });
+
+import './styles/editorial.css';
+
+document.getElementById('amhLink')?.addEventListener('click', () => {
+  document.querySelectorAll<HTMLButtonElement>('#caseTabs button')[1]?.click();
+});
+document.querySelector('.highlights a')?.addEventListener('click', () => {
+  document.querySelector<HTMLButtonElement>('#caseTabs button')?.click();
+});
