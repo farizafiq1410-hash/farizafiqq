@@ -8,26 +8,25 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     group: "MABIMS",
     tabTitle: "MABIMS 2026",
     tabSub: "Forum empat negara",
-    eyebrow: "STUDI KASUS 01 · MABIMS 2026",
     title: "Identitas visual forum MABIMS ke-50",
     summary:
-      "Merancang identitas visual utama serta sistem penyesuaian format di Figma untuk forum antarnegara MABIMS (Brunei Darussalam, Indonesia, Malaysia, dan Singapura) bersama Kementerian Agama RI serta UIN Syarif Hidayatullah Jakarta.",
+      "Saya merancang identitas visual untuk pertemuan Brunei Darussalam, Indonesia, Malaysia, dan Singapura.",
     meta: {
       client: "Pusat Informasi & Humas UIN Jakarta · Kemenag RI",
-      role: "Desainer Grafis & Pengelola Protokol Visual",
+      role: "Desainer grafis",
       year: "November 2026",
-      deliverables: "Key Visual Utama (2 Eksplorasi) & Sistem Figma"
+      deliverables: "Dua pilihan desain acara"
     },
     challenge:
-      "Forum diplomatik lintas negara menuntut presisi protokol komunikasi korporat yang tinggi. Desain harus menyatukan dua identitas instansi besar (Kementerian Agama RI dan UIN Jakarta), kaligrafi Arab \"Khaira Ummah\", judul seminar yang panjang, serta empat bendera negara anggota tanpa membuat tata letak terlihat penuh.",
+      "Judul seminar yang panjang harus berbagi ruang dengan dua logo, empat bendera, dan kaligrafi Khaira Ummah.",
     approach:
-      "Saya menyusun struktur tata letak simetris dan modular di Figma agar setiap elemen mudah disesuaikan ke berbagai ukuran media. Dua arah warna disiapkan — palet biru-hijau-emas yang segar serta varian biru formal — agar pimpinan dan panitia memiliki pilihan yang selaras dengan karakter ruang acara.",
+      "Saya menempatkan logo Kementerian Agama dan UIN Jakarta sejajar di atas judul. Keempat bendera saya buat sama besar.",
     outcome:
-      "Saya menempatkan empat bendera dalam proporsi setara dan mempertegas kontras kontak resmi pada desain akhir.",
-    protocolPoints: [
-      "Penempatan sejajar logo Kementerian Agama RI dan UIN Syarif Hidayatullah Jakarta pada area aman bagian atas.",
-      "Kesetaraan ukuran dan urutan resmi bendera Brunei Darussalam, Indonesia, Malaysia, dan Singapura.",
-      "Sistem komponen di Figma mempercepat penyesuaian format tanpa mengurangi ketajaman hierarki tipografi."
+      "Saya menyiapkan dua pilihan warna untuk panitia, satu dominan biru dan satu lagi memadukan biru, hijau, dan emas.",
+    notesTitle: "Tata letak forum",
+    designNotes: [
+      "Urutan bendera mengikuti urutan resmi negara anggota.",
+      "Saya memakai komponen Figma agar susunan elemen bisa disesuaikan dengan ukuran media."
     ],
     galleryLayout: "comparison",
     assets: [
@@ -35,7 +34,7 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
         src: "/media/mabims/figma-proses.webp",
         thumb: "/media/mabims/figma-proses-sm.webp",
         alt: "Tangkapan layar ruang kerja Figma sistem multi-format MABIMS 2026",
-        caption: "01 · Ruang Kerja Figma — Arsitektur Multi-Format & Eksplorasi MABIMS 2026",
+        caption: "Susunan desain MABIMS di Figma",
         kind: "image",
         ratioLabel: "Proses Figma"
       },
@@ -43,7 +42,7 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
         src: "/media/mabims/kv-utama.webp",
         thumb: "/media/mabims/kv-utama-sm.webp",
         alt: "Key Visual Utama Seminar Kertas Tema MABIMS 2026 eksplorasi biru-hijau",
-        caption: "02 · Key Visual Utama (Eksplorasi Aksen Hijau & Emas)",
+        caption: "Desain dengan aksen hijau dan emas",
         kind: "image",
         ratioLabel: "Poster 4:5"
       },
@@ -51,15 +50,15 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
         src: "/media/mabims/kv-varian-biru.webp",
         thumb: "/media/mabims/kv-varian-biru-sm.webp",
         alt: "Key Visual varian biru formal Seminar Kertas Tema MABIMS 2026",
-        caption: "03 · Key Visual Varian Formal (Monokrom Biru Korporat)",
+        caption: "Alternatif biru",
         kind: "image",
         ratioLabel: "Varian 4:5"
       }
     ],
     metrics: [
       { value: "4 Negara", label: "Delegasi Brunei, Indonesia, Malaysia & Singapura" },
-      { value: "Figma", label: "Sistem Modular & Penyesuaian Lintas Format" },
-      { value: "100%", label: "Patuh Protokol Kemenag RI & UIN Jakarta" }
+      { value: "Figma", label: "Penyesuaian ukuran desain" },
+      { value: "2 versi", label: "Pilihan warna untuk panitia" }
     ]
   },
   {
@@ -68,26 +67,25 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     group: "Presentation Deck",
     tabTitle: "AMH 2026",
     tabSub: "Presentasi resmi",
-    eyebrow: "STUDI KASUS 02 · AMH 2026",
     title: "Presentasi resmi UIN Jakarta untuk AMH 2026",
     summary:
-      "Penyusunan presentation deck 11 slide untuk kategori Media Audiovisual Anugerah Media Humas 2026 — memaparkan pengabdian KKN Nusantara 2026 UIN Jakarta di Desa Bojong Menteng, Kabupaten Lebak, secara runtut bersama bukti data kinerja YouTube.",
+      "Saya menyusun presentasi UIN Jakarta untuk Anugerah Media Humas (AMH) 2026.",
     meta: {
       client: "UIN Syarif Hidayatullah Jakarta · KOMDIGI AMH 2026",
-      role: "Perancang Presentation Deck & Struktur Narasi",
+      role: "Desainer presentasi",
       year: "Oktober 2026",
-      deliverables: "Deck Presentasi 11 Slide (PDF) & Video Dokumenter (5:13)"
+      deliverables: "Presentasi 11 slide (PDF)"
     },
     challenge:
-      "Materi penilaian Anugerah Media Humas tingkat nasional harus memadukan kedalaman cerita kemanusiaan di gerbang tanah Baduy dengan bukti kinerja kanal digital yang terukur — disajikan secara ringkas, bersih, dan meyakinkan di hadapan dewan juri.",
+      "Juri perlu memahami isi liputan di Baduy sekaligus melihat data penonton YouTube.",
     approach:
-      "Saya menyusun alur 11 slide layaknya laporan eksekutif visual: sampul mockup perangkat → latar belakang Tridarma & kode QR video → tiga pilar ekoteologi serta falsafah Baduy → dokumentasi seni tradisional warga → data analitik YouTube Studio kanal dan video → kontribusi lapangan → refleksi penutup dan kontak resmi.",
+      "Saya membuka presentasi dengan latar liputan dan kode QR menuju video. Setelah foto kegiatan warga, saya menampilkan data dari YouTube Studio.",
     outcome:
-      "UIN Jakarta menggunakan presentasi 11 slide ini dalam Anugerah Media Humas 2026 kategori Media Audiovisual.",
-    protocolPoints: [
-      "Keselarasan penempatan identitas KOMDIGI dan UIN Syarif Hidayatullah Jakarta pada slide pembuka dan penutup.",
-      "Penyajian tangkapan layar asli YouTube Studio sebagai bukti transparansi 4,2 juta penayangan kanal dan 35,1% trafik eksternal.",
-      "Menjaga etika representasi masyarakat lokal dengan sudut pandang hadir untuk belajar, mendengar, dan menyaksikan."
+      "UIN Jakarta menggunakan 11 slide ini untuk penilaian kategori Media Audiovisual.",
+    notesTitle: "Sumber data",
+    designNotes: [
+      "Tangkapan layar YouTube Studio memperlihatkan data kanal dan video.",
+      "Angka 4,2 juta penayangan merujuk pada seluruh kanal UIN Jakarta."
     ],
     pillars: [
       {
@@ -115,14 +113,14 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     galleryLayout: "grid",
     assets: [],
     metrics: [
-      { value: "11 Slide", label: "Deck Presentasi Lengkap AMH 2026" },
+      { value: "11 Slide", label: "Presentasi AMH 2026" },
       { value: "4,2 Jt", label: "Total Penayangan Kanal (@uinjktofficial)" },
       { value: "66 Rb+", label: "Pelanggan Kanal YouTube Resmi" },
       { value: "35,1%", label: "Trafik Eksternal Video KKN" }
     ],
     ctas: [
       {
-        label: "Unduh Deck Lengkap (11 Slide PDF)",
+        label: "Unduh presentasi (PDF)",
         href: "/media/docs/deck-amh-2026.pdf",
         external: true
       },
@@ -139,26 +137,25 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     group: "Konten Harian",
     tabTitle: "Humas UIN",
     tabSub: "Komunikasi publik",
-    eyebrow: "STUDI KASUS 03 · HUMAS UIN",
     title: "Informasi harian untuk sivitas akademika",
     summary:
-      "Mengelola arus publikasi harian Pusat Informasi dan Humas UIN Jakarta agar tetap kredibel saat menyampaikan berita dan pernyataan belasungkawa, sekaligus komunikatif dalam konten edukasi dan Media Partner.",
+      "Saya membuat materi harian untuk kanal resmi UIN Jakarta.",
     meta: {
       client: "Pusat Informasi & Humas UIN Jakarta",
-      role: "Desainer Konten Harian & Komunikasi Publik",
+      role: "Desainer grafis",
       year: "2026",
-      deliverables: "Kartu Berita, Konten Edukasi, Belasungkawa & Media Partner"
+      deliverables: "Berita, pengumuman, dan materi edukasi"
     },
     challenge:
-      "Kanal resmi institusi pendidikan tinggi menjangkau pemangku kepentingan yang beragam, mulai dari pimpinan kementerian hingga mahasiswa. Komunikasi publik harian menuntut kecepatan produksi yang tinggi tanpa pernah mengabaikan ketepatan pesan, etika publikasi, dan standar identitas universitas.",
+      "Berita, ucapan belasungkawa, dan informasi fakultas perlu disampaikan dengan nada yang berbeda.",
     approach:
-      "Saya mengunci identitas lembaga melalui dua jangkar visual wajib (deretan logo instansi di atas dan bilah kontak resmi di bawah), lalu menyesuaikan nada desain di bidang utama: gaya editorial bersih untuk #UINJKTNews, nuansa khidmat untuk publikasi belasungkawa (Pray For NTT), antarmuka pesan untuk edukasi fakultas, serta bingkai kolase terstandar untuk Media Partner.",
+      "Saya menonjolkan judul pada berita, memakai tata letak sederhana untuk ucapan duka, dan meniru tampilan percakapan untuk materi edukasi.",
     outcome:
-      "Tim humas dapat menggunakan format berbeda untuk berita, ucapan belasungkawa, dan materi edukasi.",
-    protocolPoints: [
-      "Deretan logo instansi dan bilah informasi kontak resmi menjadi jangkar konsistensi pada seluruh kategori harian.",
-      "Bingkai standar Media Partner menjaga keselarasan visual saat memuat poster acara eksternal organisasi mahasiswa.",
-      "Alur kerja terpadu di Figma dan Adobe Photoshop mempercepat publikasi responsif pada hari yang sama."
+      "Tim humas memiliki beberapa format yang bisa dipilih sesuai jenis pengumuman.",
+    notesTitle: "Identitas kampus",
+    designNotes: [
+      "Logo kampus berada di atas dan informasi kontak di bawah.",
+      "Untuk poster organisasi mahasiswa, saya menambahkan bingkai tanpa mengubah isi poster."
     ],
     galleryLayout: "grid",
     assets: [
@@ -174,7 +171,7 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
         src: "/media/daily/pray-for-ntt.webp",
         thumb: "/media/daily/pray-for-ntt-sm.webp",
         alt: "Publikasi Belasungkawa Pray For NTT",
-        caption: "Komunikasi Empati — Pray For NTT",
+        caption: "Ucapan duka untuk NTT",
         kind: "image",
         ratioLabel: "Resmi"
       },
@@ -228,9 +225,9 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
       }
     ],
     metrics: [
-      { value: "9 Aset", label: "Berita, Edukasi, Empati & Media Partner" },
-      { value: "Responsif", label: "Alur Produksi Harian Tepat Waktu" },
-      { value: "Terstandar", label: "Patuh Panduan Identitas UIN Jakarta" }
+      { value: "Berita", label: "#UINJKTNews" },
+      { value: "Edukasi", label: "#UINJKTInsight" },
+      { value: "Acara", label: "Poster kegiatan mahasiswa" }
     ]
   },
   {
@@ -239,26 +236,25 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     group: "Wisuda & Acara",
     tabTitle: "Wisuda & acara",
     tabSub: "Layar dan digital",
-    eyebrow: "STUDI KASUS 04 · WISUDA & ACARA",
     title: "Dari layar wisuda ke liputan digital",
     summary:
-      "Mengelola identitas visual agenda berskala besar — dari layar Videotron 7×3,5 m dan bingkai liputan langsung 9:16 hingga Key Visual Hari Guru 2026, Sumpah Pemuda, Doa Bersama Nasional, serta capaian AKIP Informatif.",
+      "Saya merancang materi Wisuda ke-141 dan Hari Guru untuk layar panggung dan media sosial.",
     meta: {
       client: "Pusat Informasi & Humas UIN Jakarta",
-      role: "Desainer Visual Acara & Spesialis Penyesuaian Format",
+      role: "Desainer grafis acara",
       year: "Sep – Nov 2026",
-      deliverables: "Videotron 7×3,5 m, Liputan 9:16, KV Hari Guru & Hari Besar"
+      deliverables: "Layar panggung, bingkai liputan, dan poster"
     },
     challenge:
-      "Agenda seremonial seperti Wisuda ke-141 dan peringatan Hari Guru membutuhkan keseragaman visual di berbagai dimensi ekstrem: layar panggung auditorium berasio 2:1 (7×3,5 meter), bingkai foto liputan langsung 9:16, publikasi Wisudawan Terbaik 4:5, hingga spanduk situs web.",
+      "Susunan teks yang cocok untuk layar lebar sulit dibaca jika langsung diperkecil ke layar ponsel.",
     approach:
-      "Seluruh komponen visual (tipografi utama, ornamen bingkai, deretan 5 logo resmi, dan bilah kontak bawah) dibangun secara modular di Figma. Pendekatan ini menjaga proporsi, jarak aman teks, dan keterbacaan pada setiap rasio sekaligus mempercepat penyesuaian revisi menjelang pelaksanaan.",
+      "Saya menata ulang judul, logo, dan bingkai foto di Figma untuk tiap ukuran layar.",
     outcome:
-      "Identitas wisuda tampil pada videotron 7 × 3,5 m, carousel, dan bingkai liputan vertikal 9:16.",
-    protocolPoints: [
-      "Integrasi presisi hingga 5 logo kelembagaan (Kemenag, UIN, BLU, Unggul, dan 69 Tahun UIN Jakarta).",
-      "Area aman vertikal 9:16 memperhitungkan tata letak antarmuka Instagram Story agar foto dokumentasi tetap bersih.",
-      "Pengorganisasian papan kerja Figma per rasio memudahkan koordinasi cepat dengan tim protokol dan peliputan."
+      "Desain wisuda tampil di videotron 7 × 3,5 meter, unggahan berseri, dan bingkai liputan vertikal.",
+    notesTitle: "Penyesuaian untuk ponsel",
+    designNotes: [
+      "Pada Instagram Story, saya menyisakan ruang agar tombol aplikasi tidak menutupi foto.",
+      "Untuk unggahan Wisudawan Terbaik, saya memakai format potret 4:5."
     ],
     galleryLayout: "grid",
     assets: [
@@ -298,7 +294,7 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
         src: "/media/event/hari-guru.webp",
         thumb: "/media/event/hari-guru-sm.webp",
         alt: "Key Visual Hari Guru 25 November 2026",
-        caption: "KV Hari Guru — 25 November 2026",
+        caption: "Poster Hari Guru — 25 November 2026",
         kind: "image",
         ratioLabel: "KV 4:5"
       },
@@ -339,26 +335,25 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     group: "RDKFM",
     tabTitle: "RDKFM",
     tabSub: "Radio kampus",
-    eyebrow: "STUDI KASUS 05 · RDKFM",
     title: "Identitas visual 107.9 RDKFM",
     summary:
-      "Menjaga keseragaman identitas visual organisasi penyiaran 107.9 RDKFM melalui penyusunan panduan merek (brand guideline), produksi konten vertikal 9:16, hingga desain sertifikat cetak resmi untuk acara tahunan.",
+      "Saya ikut menyusun panduan visual radio kampus 107.9 RDKFM.",
     meta: {
       client: "107.9 RDKFM — UIN Syarif Hidayatullah Jakarta",
-      role: "Creative Department (Digital & Cetak)",
+      role: "Desainer grafis, tim kreatif",
       year: "2025 – Sekarang",
-      deliverables: "Panduan Merek, Konten 9:16 & Sertifikat Cetak"
+      deliverables: "Panduan visual, promosi siaran, dan sertifikat"
     },
     challenge:
-      "Sebagai media penyiaran mahasiswa, RDKFM memerlukan komunikasi visual yang segar dan dekat dengan audiens muda di media sosial, namun tetap tertib, formal, dan kredibel ketika menerbitkan dokumen cetak seperti sertifikat lomba maupun apresiasi mitra radio.",
+      "Promosi siaran perlu menarik perhatian di ponsel, sedangkan sertifikat harus mudah dibaca saat dicetak.",
     approach:
-      "Pada kanal media sosial, saya menerapkan warna cerah kontras tinggi, olahan foto ekspresif, serta elemen antarmuka klasik agar identitas siaran cepat dikenali. Sebaliknya, pada materi cetak (Sertifikat ROFFAIR 2026 dan SAOS), struktur dibuat lapang, tegas, dan beresolusi tinggi agar nyaman dibaca dan siap naik cetak.",
+      "Untuk siaran, saya memadukan foto dan warna cerah. Pada sertifikat, saya memberi lebih banyak ruang untuk nama penerima dan tanda tangan.",
     outcome:
-      "Saya ikut menyusun panduan visual dan menerapkannya pada konten siaran serta sertifikat ROFFAIR dan SAOS.",
-    protocolPoints: [
-      "Penempatan konsisten logo 107.9 RDKFM dan informasi kanal siaran pada seluruh format vertikal 9:16.",
-      "Pemisahan karakter yang jelas antara nada komunikatif media sosial dan tata letak resmi sertifikat cetak.",
-      "Penyediaan berkas siap cetak beresolusi tinggi dengan ruang aman untuk nomor surat dan pengesahan tanda tangan."
+      "Saya menerapkan panduan itu pada promosi siaran serta sertifikat ROFFAIR dan SAOS.",
+    notesTitle: "Persiapan publikasi",
+    designNotes: [
+      "Logo dan informasi kanal siaran menempati posisi yang sama pada setiap promosi.",
+      "Berkas cetak memuat ruang untuk nomor surat dan pengesahan."
     ],
     galleryLayout: "grid",
     assets: [
@@ -414,7 +409,7 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     metrics: [
       { value: "2025 – Kini", label: "Aktif di Creative Department RDKFM" },
       { value: "Digital & Cetak", label: "Konten 9:16 hingga Sertifikat Resmi" },
-      { value: "Konsisten", label: "Berpedoman pada Brand Guideline" }
+      { value: "Sertifikat", label: "ROFFAIR dan SAOS" }
     ]
   },
   {
@@ -423,26 +418,25 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     group: "Proyek Personal",
     tabTitle: "@parisGFX",
     tabSub: "Pinterest",
-    eyebrow: "STUDI KASUS 06 · @PARISGFX",
     title: "6,6 juta tayangan organik di Pinterest",
     summary:
-      "Ruang eksplorasi kreatif pribadi untuk melatih kepekaan komposisi, tipografi ekspresif, pewarnaan, dan pemahaman perilaku audiens digital hingga mencapai 6,6 juta tayangan organik di Pinterest.",
+      "Di luar kegiatan kampus, saya membuat poster dan gambar latar yang saya bagikan lewat akun pribadi @parisGFX.",
     meta: {
       client: "Proyek Personal · @parisGFX (Pinterest)",
-      role: "Desainer Grafis & Pengarah Visual",
+      role: "Desainer grafis",
       year: "Jul 2025 – Des 2026",
-      deliverables: "Studi Komposisi, Poster Tipografi & Seri Wallpaper"
+      deliverables: "Poster tipografi dan gambar latar"
     },
     challenge:
-      "Di tengah rutinitas desain kelembagaan yang serba terikat aturan, penting untuk memiliki ruang eksperimen guna mengasah insting visual dan membaca pola daya tarik konten digital. Pada platform visual seperti Pinterest, karya harus langsung memikat perhatian dalam hitungan detik agar disimpan oleh audiens.",
+      "Saat gambar tampil kecil di Pinterest, tulisan dan objek utama mudah tenggelam di antara detail lain.",
     approach:
-      "Saya mengeksplorasi beragam pendekatan visual: kontras tajam hitam-putih-merah, tata letak panel dialog bernuansa editorial (\"Cuman Temen?\"), hingga komposit pencahayaan dan elemen antarmuka tipis pada rasio 9:16 maupun 16:9. Kinerja tiap karya dipantau dari tingkat keterlibatan dan frekuensi simpan.",
+      "Saya mencoba siluet dan warna kontras. Untuk poster “Cuman Temen?”, saya menyusun teks seperti panel percakapan.",
     outcome:
-      "Selama periode 1 Juli 2025 hingga 12 Desember 2026, kanal @parisGFX mencatat 6,6 juta tayangan organik, 2,6 juta total audiens, 299 ribu keterlibatan, dan 42 ribu frekuensi simpan tanpa dukungan iklan berbayar.",
-    protocolPoints: [
-      "Menekankan kekuatan siluet, kontras warna, dan fokus utama agar pesan visual langsung terbaca pada pratinjau kecil.",
-      "Menjaga konsistensi kualitas pewarnaan serta eksperimen tata letak di berbagai rasio layar.",
-      "Wawasan mengenai daya tarik audiens digital dari proyek personal diterapkan kembali pada strategi konten publik."
+      "Dari 1 Juli 2025 hingga 12 Desember 2026, akun ini mencatat 6,6 juta tayangan organik dan 42 ribu penyimpanan.",
+    notesTitle: "Cara saya membaca statistik",
+    designNotes: [
+      "Saya melihat seberapa sering orang menyimpan setiap pin.",
+      "Angka di sini mencakup seluruh akun, bukan hanya karya yang ditampilkan."
     ],
     galleryLayout: "grid",
     assets: [
@@ -458,7 +452,7 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
         src: "/media/personal/cuman-temen.webp",
         thumb: "/media/personal/cuman-temen-sm.webp",
         alt: "Poster tipografi panel dialog Cuman Temen oleh parisGFX",
-        caption: "\"Cuman Temen?\" — Tipografi Panel Editorial",
+        caption: "\"Cuman Temen?\" — Panel percakapan",
         kind: "image",
         ratioLabel: "4:5"
       },
@@ -466,7 +460,7 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
         src: "/media/personal/sakura-wallpaper.webp",
         thumb: "/media/personal/sakura-wallpaper-sm.webp",
         alt: "Wallpaper atmosfer sakura dengan lapisan antarmuka HUD",
-        caption: "Pewarnaan Atmosfer & Lapisan HUD",
+        caption: "Warna pastel dan elemen antarmuka",
         kind: "image",
         ratioLabel: "9:16"
       },
@@ -498,7 +492,7 @@ export const CASE_STUDIES_DATA: CaseStudy[] = [
     metrics: [
       { value: "6,6 Jt", label: "Total Tayangan Organik" },
       { value: "2,6 Jt", label: "Total Audiens Terjangkau" },
-      { value: "42 Rb", label: "Frekuensi Disimpan Audiens" }
+      { value: "42 Rb", label: "Penyimpanan" }
     ],
     ctas: [
       {

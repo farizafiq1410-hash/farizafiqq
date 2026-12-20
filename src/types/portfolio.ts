@@ -62,7 +62,6 @@ export interface CaseStudy {
   group: string;
   tabTitle: string;
   tabSub: string;
-  eyebrow: string;
   title: string;
   summary: string;
   meta: {
@@ -74,7 +73,8 @@ export interface CaseStudy {
   challenge: string;
   approach: string;
   outcome: string;
-  protocolPoints: string[];
+  notesTitle: string;
+  designNotes: string[];
   pillars?: CaseStudyPillar[];
   quote?: CaseStudyQuote;
   youtubeEmbedId?: string;

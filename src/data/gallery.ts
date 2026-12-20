@@ -25,7 +25,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
   // MABIMS 2026 (3)
   {
     id: "gal-mabims-kv",
-    title: "KV Utama Seminar Kertas Tema MABIMS 2026",
+    title: "Desain Seminar Kertas Tema MABIMS 2026",
     category: "mabims",
     categoryLabel: "MABIMS",
     formatLabel: "4:5 · Key Visual",
@@ -33,7 +33,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/mabims/kv-utama.webp",
     thumb: "/media/mabims/kv-utama-sm.webp",
     alt: "Key Visual Utama Seminar Kertas Tema MABIMS 2026",
-    caption: "KV Utama SOM ke-50 MABIMS 2026 — eksplorasi palet biru-hijau-emas dengan protokol logo Kemenag RI & UIN Jakarta.",
+    caption: "Pilihan biru, hijau, dan emas untuk MABIMS 2026.",
     kind: "image",
     orientation: "portrait",
     featured: true
@@ -48,7 +48,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/mabims/kv-varian-biru.webp",
     thumb: "/media/mabims/kv-varian-biru-sm.webp",
     alt: "Key Visual Varian Biru Formal MABIMS 2026",
-    caption: "Varian korporat monokrom biru untuk konsistensi publikasi formal forum 4 negara anggota MABIMS.",
+    caption: "Alternatif biru untuk forum MABIMS.",
     kind: "image",
     orientation: "portrait",
     featured: true
@@ -227,7 +227,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/daily/uinjkt-news.webp",
     thumb: "/media/daily/uinjkt-news-sm.webp",
     alt: "Kartu berita #UINJKTNews tentang 455 penerima KIP Kuliah 2026",
-    caption: "Kartu berita mingguan memadukan keterbacaan tajuk jurnalistik dengan dokumentasi lapangan kampus.",
+    caption: "Judul berita mingguan dan foto liputan kampus.",
     kind: "image",
     orientation: "portrait",
     featured: true
@@ -242,7 +242,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/daily/pray-for-ntt.webp",
     thumb: "/media/daily/pray-for-ntt-sm.webp",
     alt: "Publikasi belasungkawa resmi UIN Jakarta atas gempa bumi Nusa Tenggara Timur",
-    caption: "Komunikasi respons cepat dan pernyataan empati resmi universitas atas musibah gempa bumi di Nusa Tenggara Timur.",
+    caption: "Ucapan duka UIN Jakarta untuk korban gempa di Nusa Tenggara Timur.",
     kind: "image",
     orientation: "portrait",
     featured: true
@@ -314,7 +314,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/daily/jaga-sikap.webp",
     thumb: "/media/daily/jaga-sikap-sm.webp",
     alt: "Konten edukasi Kode Etik Mahasiswa UIN Jakarta di lingkungan masyarakat",
-    caption: "Sosialisasi nilai dan tata krama kemahasiswaan dalam visual cerah yang mudah dicerna audiens kampus.",
+    caption: "Panduan tata krama mahasiswa.",
     kind: "image",
     orientation: "portrait"
   },
@@ -328,7 +328,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/daily/alumni-joey.webp",
     thumb: "/media/daily/alumni-joey-sm.webp",
     alt: "Konten harian aktual olahraga yang dikaitkan dengan topik mahasiswa",
-    caption: "Pemanfaatan momentum berita aktual sebagai pembuka diskusi seputar rencana pascakelulusan mahasiswa.",
+    caption: "Diskusi tentang rencana setelah lulus.",
     kind: "image",
     orientation: "portrait"
   },
@@ -342,7 +342,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/daily/semester-akhir.webp",
     thumb: "/media/daily/semester-akhir-sm.webp",
     alt: "Konten keseharian mahasiswa semester akhir UIN Jakarta",
-    caption: "Konten ringan bertema keseharian kampus untuk menjaga keterlibatan organik pengikut kanal resmi.",
+    caption: "Cerita keseharian mahasiswa di kampus.",
     kind: "image",
     orientation: "portrait"
   },
@@ -358,7 +358,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/rdkfm/sertifikat-roffair.webp",
     thumb: "/media/rdkfm/sertifikat-roffair-sm.webp",
     alt: "Sertifikat Penghargaan Juara 2 RDK Announcing Competition ROFFAIR 2026",
-    caption: "Desain sertifikat cetak beresolusi tinggi untuk pemenang RDK Announcing Competition dalam rangkaian ROFFAIR 2026.",
+    caption: "Sertifikat pemenang RDK Announcing Competition di ROFFAIR 2026.",
     kind: "image",
     orientation: "landscape",
     featured: true
@@ -373,7 +373,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/rdkfm/sertifikat-saos.webp",
     thumb: "/media/rdkfm/sertifikat-saos-sm.webp",
     alt: "Sertifikat Sansor Open House RDKFM untuk Radio Mercu Buana",
-    caption: "Materi cetak resmi Sansor Open House 107.9 RDKFM dengan tata letak formal yang rapi dan bersih.",
+    caption: "Materi cetak Sansor Open House 107.9 RDKFM.",
     kind: "image",
     orientation: "landscape"
   },
@@ -387,7 +387,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/rdkfm/pdd-revisi.webp",
     thumb: "/media/rdkfm/pdd-revisi-sm.webp",
     alt: "Desain konten media sosial RDKFM bertema PDD Revisi",
-    caption: "Publikasi vertikal 9:16 bergaya enerjik sesuai karakter pendengar muda 107.9 RDKFM.",
+    caption: "Promosi siaran RDKFM dalam format vertikal.",
     kind: "image",
     orientation: "portrait",
     featured: true
@@ -402,7 +402,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/rdkfm/kebiasaan-sebelum-pergi.webp",
     thumb: "/media/rdkfm/kebiasaan-sebelum-pergi-sm.webp",
     alt: "Desain konten RDKFM Kebiasaan Sebelum Pergi bergaya antarmuka jendela retro",
-    caption: "Pengolahan visual bergaya jendela antarmuka klasik untuk segmen interaktif harian RDKFM.",
+    caption: "Tampilan jendela komputer klasik untuk segmen interaktif RDKFM.",
     kind: "image",
     orientation: "portrait"
   },
@@ -416,7 +416,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/rdkfm/earth-day.webp",
     thumb: "/media/rdkfm/earth-day-sm.webp",
     alt: "Desain kampanye Happy Earth Day 22 April 2026 107.9 RDKFM",
-    caption: "Visual peringatan Hari Bumi 22 April 2026 yang mengajak kepedulian lingkungan dari langkah kecil.",
+    caption: "Ajakan menjaga lingkungan untuk Hari Bumi, 22 April 2026.",
     kind: "image",
     orientation: "portrait"
   },
@@ -430,7 +430,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/rdkfm/ekspektasi-maba.webp",
     thumb: "/media/rdkfm/ekspektasi-maba-sm.webp",
     alt: "Desain konten RDKFM bertema Ekspektasi Maba Hari Pertama Kuliah",
-    caption: "Visual program kampus menyambut mahasiswa baru dengan palet warna khas siaran RDKFM.",
+    caption: "Promosi program RDKFM untuk mahasiswa baru.",
     kind: "image",
     orientation: "portrait"
   },
@@ -446,7 +446,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/personal/persona-study.webp",
     thumb: "/media/personal/persona-study-sm.webp",
     alt: "Studi komposisi grafis kontras tinggi hitam putih merah oleh parisGFX",
-    caption: "Eksplorasi komposisi diagonal, tipografi dinamis, dan kontras hitam-putih-merah tajam oleh @parisGFX.",
+    caption: "Saya menyusun teks secara diagonal dengan warna hitam, putih, dan merah.",
     kind: "image",
     orientation: "square",
     featured: true
@@ -461,13 +461,13 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/personal/cuman-temen.webp",
     thumb: "/media/personal/cuman-temen-sm.webp",
     alt: "Poster tipografi dan panel ilustrasi Cuman Temen oleh parisGFX",
-    caption: "Eksplorasi ritme baca, tata letak dialog, dan pencahayaan monokrom bernuansa editorial.",
+    caption: "Panel percakapan dalam warna hitam putih.",
     kind: "image",
     orientation: "portrait"
   },
   {
     id: "gal-per-sakura",
-    title: "Eksplorasi Pewarnaan & Lapisan HUD",
+    title: "Warna pastel dan elemen antarmuka",
     category: "personal",
     categoryLabel: "Proyek Personal",
     formatLabel: "9:16 · Wallpaper",
@@ -475,7 +475,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/personal/sakura-wallpaper.webp",
     thumb: "/media/personal/sakura-wallpaper-sm.webp",
     alt: "Karya wallpaper atmosfer sakura dengan elemen antarmuka HUD oleh parisGFX",
-    caption: "Studi pencahayaan lembut, perpaduan warna pastel, dan penyisipan elemen antarmuka tipis.",
+    caption: "Warna pastel dan cahaya lembut pada latar bunga sakura.",
     kind: "image",
     orientation: "portrait"
   },
@@ -489,7 +489,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/personal/blocky-portrait.webp",
     thumb: "/media/personal/blocky-portrait-sm.webp",
     alt: "Studi pencahayaan dan komposit karakter oleh parisGFX",
-    caption: "Latihan kedalaman bidang (depth of field) dan penyatuan pencahayaan latar untuk format layar vertikal.",
+    caption: "Saya memburamkan latar untuk menonjolkan objek di depan.",
     kind: "image",
     orientation: "portrait"
   },
@@ -503,7 +503,7 @@ export const FULL_GALLERY_DATA: GalleryItem[] = [
     src: "/media/personal/sky-landscape.webp",
     thumb: "/media/personal/sky-landscape-sm.webp",
     alt: "Studi komposisi lanskap langit dan pencahayaan oleh parisGFX",
-    caption: "Eksplorasi komposisi ruang negatif dan suasana cahaya alam pada rasio layar lebar.",
+    caption: "Saya menyisakan ruang kosong di sekitar pemandangan.",
     kind: "image",
     orientation: "landscape"
   }

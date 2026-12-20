@@ -181,10 +181,6 @@ strong {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 4px;
-  border-radius: var(--radius-pill);
-  background: var(--color-ice);
-  border: 1px solid var(--border-hairline);
 }
 
 .nav-pill-link {

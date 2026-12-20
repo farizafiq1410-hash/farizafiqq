@@ -741,7 +741,6 @@ class EditorialPortfolioApp {
       <article class="case-article ${animateSwap ? "case-fade-in" : ""}">
         <div class="case-article-head">
           <div class="case-head-left">
-            <span class="case-eyebrow">${this.escapeHtml(cs.eyebrow)}</span>
             <h3 class="case-article-title">${this.escapeHtml(cs.title)}</h3>
             <p class="case-article-summary">${this.escapeHtml(cs.summary)}</p>
           </div>
@@ -750,7 +749,7 @@ class EditorialPortfolioApp {
             <div><dt>Instansi</dt><dd>${this.escapeHtml(cs.meta.client)}</dd></div>
             <div><dt>Peran</dt><dd>${this.escapeHtml(cs.meta.role)}</dd></div>
             <div><dt>Periode</dt><dd>${this.escapeHtml(cs.meta.year)}</dd></div>
-            <div><dt>Keluaran</dt><dd>${this.escapeHtml(cs.meta.deliverables)}</dd></div>
+            <div><dt>Karya</dt><dd>${this.escapeHtml(cs.meta.deliverables)}</dd></div>
           </dl>
         </div>
 
@@ -760,18 +759,15 @@ class EditorialPortfolioApp {
 
         <div class="case-breakdown">
           <div class="case-step">
-            <span class="case-step-label">01 &middot; TANTANGAN</span>
-            <h4>Konteks &amp; Permasalahan</h4>
+            <h4>Tantangan</h4>
             <p>${this.escapeHtml(cs.challenge)}</p>
           </div>
           <div class="case-step">
-            <span class="case-step-label">02 &middot; PENDEKATAN</span>
-            <h4>Strategi Visual &amp; Proses</h4>
+            <h4>Proses</h4>
             <p>${this.escapeHtml(cs.approach)}</p>
           </div>
           <div class="case-step">
-            <span class="case-step-label">03 &middot; HASIL</span>
-            <h4>Eksekusi &amp; Dampak</h4>
+            <h4>Hasil</h4>
             <p>${this.escapeHtml(cs.outcome)}</p>
           </div>
         </div>
@@ -780,9 +776,9 @@ class EditorialPortfolioApp {
 
         <div class="case-lower-grid ${pillarsBlock ? "has-pillars" : ""}">
           <div class="case-panel">
-            <h4 class="panel-heading">Kepatuhan Protokol &amp; Standar Desain</h4>
+            <h4 class="panel-heading">${this.escapeHtml(cs.notesTitle)}</h4>
             <ul class="protocol-list">
-              ${cs.protocolPoints.map((pt) => `<li>${this.escapeHtml(pt)}</li>`).join("")}
+              ${cs.designNotes.map((pt) => `<li>${this.escapeHtml(pt)}</li>`).join("")}
             </ul>
             ${ctaButtons}
           </div>
